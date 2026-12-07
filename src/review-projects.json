@@ -1,0 +1,202 @@
+[
+  {
+    "kind": "completed",
+    "title": "Courtyard waterline clean",
+    "service": "Pool care",
+    "locality": "Al Waab",
+    "property": "Villa courtyard",
+    "image": "/media/lap.webp",
+    "need": "The tiled band needed a clean before the pool returned to regular use.",
+    "work": "A clean tile band and a written visit summary for the owner."
+  },
+  {
+    "kind": "ongoing",
+    "title": "Weekly villa pool care",
+    "service": "Pool care",
+    "locality": "Al Waab",
+    "property": "Villa courtyard",
+    "image": "/media/select-clean.webp",
+    "need": "Surface debris and tile edges are checked during recurring visits.",
+    "work": "The last visit identified leaf collection at the shaded end. The next visit will check that corner and brush the tile edge."
+  },
+  {
+    "kind": "completed",
+    "title": "Compact plunge-pool installation",
+    "service": "Shell installation",
+    "locality": "Al Rayyan",
+    "property": "Courtyard villa",
+    "image": "/media/plunge.webp",
+    "need": "A compact courtyard and narrow gate limited the choice of shell.",
+    "work": "The installed shell fits the courtyard, with a finished surround and clear gate access."
+  },
+  {
+    "kind": "ongoing",
+    "title": "Custom pool construction",
+    "service": "Pool construction",
+    "locality": "Al Rayyan",
+    "property": "Courtyard villa",
+    "image": "/media/select-custom.webp",
+    "need": "The footprint has been set out.",
+    "work": "The footprint is marked. Next, compare the proposed coping level with the terrace threshold."
+  },
+  {
+    "kind": "completed",
+    "title": "Family garden layout",
+    "service": "Landscape design",
+    "locality": "West Bay",
+    "property": "Family garden",
+    "image": "/media/landscape.webp",
+    "need": "The existing path crossed a planting bed on the way to the shaded seats.",
+    "work": "A realigned path gives residents a direct route to the shaded seats."
+  },
+  {
+    "kind": "ongoing",
+    "title": "Garden planting phase",
+    "service": "Landscape design",
+    "locality": "West Bay",
+    "property": "Family garden",
+    "image": "/media/select-garden.webp",
+    "need": "The bed layout is marked.",
+    "work": "Bed outlines are marked. At the next review, check each plant position against afternoon shade and walking clearance."
+  },
+  {
+    "kind": "completed",
+    "title": "Drip-line repair",
+    "service": "Irrigation",
+    "locality": "Al Wakrah",
+    "property": "Residential garden",
+    "image": "/media/select-drip.webp",
+    "need": "A damaged lateral left one planting zone unevenly watered.",
+    "work": "The repaired lateral now serves the previously dry section of bed."
+  },
+  {
+    "kind": "ongoing",
+    "title": "Irrigation coverage review",
+    "service": "Irrigation",
+    "locality": "Al Wakrah",
+    "property": "Residential garden",
+    "image": "/media/select-drip.webp",
+    "need": "Compare dry and evenly watered beds, then review the affected zones with the property team.",
+    "work": "The initial walk-through identified two dry beds. Next, compare their coverage with the neighbouring zones alongside the property team."
+  },
+  {
+    "kind": "completed",
+    "title": "Pool reopening clean",
+    "service": "Pool care",
+    "locality": "The Pearl",
+    "property": "Residential compound",
+    "image": "/media/select-clean.webp",
+    "need": "The unused pool had accumulated surface debris.",
+    "work": "Debris was cleared and follow-up areas were marked on the site notes."
+  },
+  {
+    "kind": "ongoing",
+    "title": "Compound pool maintenance",
+    "service": "Pool care",
+    "locality": "The Pearl",
+    "property": "Residential compound",
+    "image": "/media/waterline.webp",
+    "need": "Coordinate recurring visits around shared access hours and record observations after each visit.",
+    "work": "Shared access hours have been recorded. At the next agreed visit, inspect the waterline and leave observations with the caretaker."
+  },
+  {
+    "kind": "completed",
+    "title": "Prefabricated courtyard pool",
+    "service": "Shell installation",
+    "locality": "Al Waab",
+    "property": "Villa courtyard",
+    "image": "/media/prefab.webp",
+    "need": "A side entrance constrained shell delivery and the deck junction needed finishing.",
+    "work": "The shell-to-deck junction was finished after delivery through the side entrance."
+  },
+  {
+    "kind": "ongoing",
+    "title": "Shell delivery planning",
+    "service": "Shell installation",
+    "locality": "Al Waab",
+    "property": "Villa courtyard",
+    "image": "/media/select-shell.webp",
+    "need": "Check the gate, turning space and proposed placement before confirming the installation sequence.",
+    "work": "The proposed delivery route is sketched. Verify the gate and turning space before agreeing the installation sequence."
+  },
+  {
+    "kind": "completed",
+    "title": "Landscape plan for a long plot",
+    "service": "Landscape design",
+    "locality": "Al Rayyan",
+    "property": "Courtyard villa",
+    "image": "/media/landscape.webp",
+    "need": "The terrace and rear seating area needed a clear route along the plot.",
+    "work": "A continuous walking route connects the rear seating area and terrace."
+  },
+  {
+    "kind": "ongoing",
+    "title": "Poolside landscape design",
+    "service": "Landscape design",
+    "locality": "Al Rayyan",
+    "property": "Courtyard villa",
+    "image": "/media/landscape.webp",
+    "need": "Compare two path layouts and review how each affects access to the water.",
+    "work": "Two path layouts are ready. The next review compares clear walking widths and access to the water."
+  },
+  {
+    "kind": "completed",
+    "title": "Poolside planting-bed irrigation",
+    "service": "Irrigation",
+    "locality": "West Bay",
+    "property": "Family garden",
+    "image": "/media/irrigation-work.webp",
+    "need": "The far end of the long planting bed received less water.",
+    "work": "Separate watering zones allow the far end of the bed to be checked on its own."
+  },
+  {
+    "kind": "ongoing",
+    "title": "Seasonal irrigation review",
+    "service": "Irrigation",
+    "locality": "West Bay",
+    "property": "Family garden",
+    "image": "/media/irrigation-work.webp",
+    "need": "Inspect emitters in exposed and shaded beds and identify areas for adjustment.",
+    "work": "The shaded and exposed beds have been marked on the plan. Inspect their emitters before selecting adjustments."
+  },
+  {
+    "kind": "completed",
+    "title": "Site-built lap pool",
+    "service": "Pool construction",
+    "locality": "Al Wakrah",
+    "property": "Residential garden",
+    "image": "/media/lap.webp",
+    "need": "The owner wanted a lap lane along the house and room for maintenance access.",
+    "work": "The lap lane follows the boundary and retains a strip for maintenance."
+  },
+  {
+    "kind": "ongoing",
+    "title": "Villa pool finish selection",
+    "service": "Pool construction",
+    "locality": "Al Wakrah",
+    "property": "Residential garden",
+    "image": "/media/hero.webp",
+    "need": "Compare basin and deck samples in daylight before the owner selects a combination.",
+    "work": "Basin and deck combinations are shortlisted. The owner will review the samples together in daylight."
+  },
+  {
+    "kind": "completed",
+    "title": "One-time cleaning before handover",
+    "service": "Pool care",
+    "locality": "The Pearl",
+    "property": "Residential compound",
+    "image": "/media/waterline.webp",
+    "need": "The property team needed a final clean and a record for handover.",
+    "work": "A final surface and waterline clean was recorded in the handover note."
+  },
+  {
+    "kind": "ongoing",
+    "title": "Recurring courtyard care",
+    "service": "Pool care",
+    "locality": "The Pearl",
+    "property": "Residential compound",
+    "image": "/media/lap.webp",
+    "need": "Review leaf collection around a planted pool edge and adjust the visit scope with the owner.",
+    "work": "Leaf collection has been logged along the planted edge. Discuss a revised visit scope with the owner at the next review."
+  }
+]
